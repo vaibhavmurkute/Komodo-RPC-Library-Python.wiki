@@ -3,3 +3,4 @@
 
 ### API Modules
 - [Address](https://github.com/V413H4V/Komodo-RPC-Library-Python/wiki/Address)
+- [Blockchain](https://github.com/V413H4V/Komodo-RPC-Library-Python/wiki/Blockchain)
