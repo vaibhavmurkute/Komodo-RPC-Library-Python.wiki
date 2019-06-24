@@ -10,7 +10,7 @@
 #### Install 'komodorpc' Python Module:
   - > ` pip install komodorpc `
 
-#### Or Download built-distribution:
+#### Or Download pre-built distribution:
 - [komodorpc-1.0](https://pypi.org/project/komodorpc/#files)
 
 ### Usage:
