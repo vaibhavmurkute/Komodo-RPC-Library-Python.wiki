@@ -12,3 +12,5 @@
 - [Network](https://github.com/V413H4V/Komodo-RPC-Library-Python/wiki/Network)
 - [Raw Transactions](https://github.com/V413H4V/Komodo-RPC-Library-Python/wiki/Raw-Transactions)
 - [Util](https://github.com/V413H4V/Komodo-RPC-Library-Python/wiki/Util)
+- [Wallet](https://github.com/V413H4V/Komodo-RPC-Library-Python/wiki/Wallet)
+
