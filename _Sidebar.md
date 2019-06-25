@@ -8,3 +8,4 @@
 - [Disclosure](https://github.com/V413H4V/Komodo-RPC-Library-Python/wiki/Disclosure)
 - [Generate](https://github.com/V413H4V/Komodo-RPC-Library-Python/wiki/Generate)
 - [Jumblr](https://github.com/V413H4V/Komodo-RPC-Library-Python/wiki/Jumblr)
+- [Mining](https://github.com/V413H4V/Komodo-RPC-Library-Python/wiki/Mining)
