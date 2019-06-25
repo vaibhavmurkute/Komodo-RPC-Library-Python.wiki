@@ -9,3 +9,6 @@
 - [Generate](https://github.com/V413H4V/Komodo-RPC-Library-Python/wiki/Generate)
 - [Jumblr](https://github.com/V413H4V/Komodo-RPC-Library-Python/wiki/Jumblr)
 - [Mining](https://github.com/V413H4V/Komodo-RPC-Library-Python/wiki/Mining)
+- [Network](https://github.com/V413H4V/Komodo-RPC-Library-Python/wiki/Network)
+- [Raw Transactions](https://github.com/V413H4V/Komodo-RPC-Library-Python/wiki/Raw-Transactions)
+- [Util](https://github.com/V413H4V/Komodo-RPC-Library-Python/wiki/Util)
